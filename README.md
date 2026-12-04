@@ -9,13 +9,13 @@ Catch what breaks, see what is slow, and follow a single request from the browse
 [![License: MIT](https://img.shields.io/github/license/IsolatorD/sentinel)](LICENSE)
 [![npm](https://img.shields.io/npm/v/@argus-isolator/browser?label=%40argus-isolator%2Fbrowser)](https://www.npmjs.com/package/@argus-isolator/browser)
 
-**[Live demo](https://3-19-1-21.sslip.io)** · [Install an SDK](#sdks) · [Self-host it](#run-it-yourself) · [Documentación técnica (español)](#documentación-técnica)
+**[Live demo](https://sentinel.danrod.dev)** · [Install an SDK](#sdks) · [Self-host it](#run-it-yourself) · [Documentación técnica (español)](#documentación-técnica)
 
 </div>
 
 ![Sentinel overview dashboard](docs/screenshots/overview.png)
 
-> The live demo is open: create your own account, make a project and send it an event. It runs on a small free-tier VM with per-project limits (10,000 events and 10,000 transactions a month, 30 days of retention), under a temporary `sslip.io` address.
+> The live demo is open: create your own account, make a project and send it an event. It runs on a small free-tier VM with per-project limits (10,000 events and 10,000 transactions a month, 30 days of retention).
 
 ## What it does
 
